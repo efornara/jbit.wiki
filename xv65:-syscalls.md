@@ -32,7 +32,7 @@ Extra
 * ENV
 * TIME
 
-ARGC, ARGC and ENV are a mechanism to get the process starting environment. TIME seemed too easy and too useful not to implement.
+ARGC, ARGV and ENV are a mechanism to get the process starting environment. TIME seemed too easy and too useful not to implement.
 
 TODO
 ----
