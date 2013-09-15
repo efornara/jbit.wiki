@@ -22,21 +22,28 @@ Note that I'm using a small buffer (6 bytes) because I only need to make sure th
 Printing Bytes
 --------------
 
-Escape codes often embed decimal numbers that can be a pain to format in 6502 assembly. Also note that the CPU in JBit does not support BCD. You can send a decimal number from 0 to 255 by writing it into PUTUINT8. For example, this:
+Escape codes often embed decimal numbers that can be a pain to format in 6502 assembly. Also note that the CPU in JBit does not support BCD. You can write a decimal number from 0 to 255 to stdout by writing it into PUTUINT8. For example, this:
 
     LDA #100
     STA PUTUINT8
 
-Write the characters '1', '0', '0' to stdout. Just like PUTCHAR, PUTUINT8 is buffered.
+writes the characters '1', '0', '0' to stdout. Just like PUTCHAR, PUTUINT8 is buffered.
+
+Random Numbers
+--------------
+
+The register RANDOM has been imported from microio, here is its (admittedly terse) specification:
+
+On read: get a random number <= n (255 by default). On write: set n (if > 0), or swap the number generator (if == 0). There are two number generators: one (used by default) is initialized using the time at the start of the program, the other is initialized with a constant.
 
 Unix
 ----
 
-I'm not experienced in writing demos, so I'm not be the best person to give out advice. However, if you have a Windows background, it might not be apparent how you can get certain effects.
+I'm not experienced in writing demos, so I'm not be the best person to give out advice. However, if you have a Windows background, it might not be apparent how you can get certain effects. here are some tips.
 
-In Unix-like operating systems, you can do a lot by using files. For example, in Linux you can access a joystick by opening "/dev/input/js0" (see joystick-api.txt in the Linux kernel documentation). Note that, at least at this stage, xv65 does not provide mapping to ioctl(2).
+In Unix-like operating systems, you can do a lot by using files. For example, in Linux you can access a joystick by opening "/dev/input/js0" (see [joystick-api.txt](https://github.com/torvalds/linux/blob/master/Documentation/input/joystick-api.txt) in the Linux kernel documentation). Note that, at least at this stage, xv65 does not provide mapping to ioctl(2).
 
-Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from its stdin. You can PIPE, FORK, CLOSE, DUP, EXEC... to get a communication channel to it. Something like this (in C, for notational convenience):
+Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from stdin. You can PIPE, FORK, CLOSE, DUP, EXEC... to get a communication channel to the synthesizer. Something like this (in C, for notational convenience; sys.c is [here](https://github.com/efornara/cc65/blob/master/samples/xv65/sys.c)):
 
     unsigned char sid_fd;
 
@@ -46,19 +53,21 @@ Instead of files and ioctl, I personally consider using processes and pipes inhe
     } sid_cmd;
 
     void sid_open() {
-        // setup sid_fd; code omitted; see sys.c - test_pipe in my cc65 fork
+        // setup sid_fd; code omitted; see test_pipe in sys.c
     }
 
     void sid_send() {
         write(sid_fd, &sid_cmd, sizeof(sid_cmd));
     }
 
-You can send commands to the synthesizer like this:
+A fragment like this would then be used to send commands to the synthesizer:
 
     sid_cmd.reg = SID_FREQLO1;
     sid_cmd.val = 10;
     sid_send();
 
-Note that this setup does the right thing: if you have a multicore CPU, the synthesizer can run on a different core.
+Of course on a real demo you might want to batch multiple SID commands and issue a single WRITE request.
+
+Note that this setup does the right thing: if you have a multicore CPU, the operating system can schedule the synthesizer to run on a different core.
 
 Anyway, these are just ideas and I'm not an expert. You're welcome to experiment, and if you're missing something, you're welcome to fork.
