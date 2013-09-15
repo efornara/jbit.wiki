@@ -175,3 +175,26 @@ Here is the equivalent program without using SLEEP:
         *(char*)PUTCHAR = 'X';
         *(char*)FRMDRAW = 0;
     }
+
+Fail-fast and Tracing
+---------------------
+
+When you send a request, you can check if it was successful by reading from REQRES. If it is non-zero, there was a problem. Testing it each time my be annoying, so you can enable an "exit when there is an error" mode:
+
+    *(char*)ERREXIT = 1;
+
+From now on, it a request fails or if you access unmapped registers in the IO range (512-767, 0x200-0x2ff), your program dumps the offending data to stderr and exits. This is especially useful when you're getting started.
+
+If exiting is too drastic, you can enable tracing instead:
+
+    *(char*)TRCLEVEL = 1;
+
+You get the same information as with ERREXIT, but without the exiting. If you need to trace every request, you can use tracing level 2:
+
+    *(char*)TRCLEVEL = 2;
+
+To avoid cluttering the output, you might want to redirect stderr:
+
+    jbit 2>trace.txt myprog.jb
+
+Write 0 into ERREXIT / TRCLEVEL to revert back to the standard behaviour.
