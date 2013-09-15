@@ -1,6 +1,6 @@
-Download Link: **[windows.zip](http://sourceforge.net/projects/jbit/files/jbit/Resources/windows.zip/download)** (520K).
+JBit targets Linux and other UNIX-like operating systems, so in Windows you only get a very limited simulator (it comes with just the "simple" device), but you also get the support files for cc65 that can be used to compile JB files to be installed in a mobile phone running the MIDP version of JBit.
 
-You get very a very limited simulator (it comes with just the "simple" device), but you get the support files for cc65 too.
+Download Link: **[windows.zip](http://sourceforge.net/projects/jbit/files/jbit/Resources/windows.zip/download)** (520K).
 
 I assume you have the *standard distribution* of [cc65](http://oliverschmidt.github.io/cc65/index.html) working on Windows, i.e., you can get a prompt from where you can start ca65, cl65, etc... See [Getting Started](http://oliverschmidt.github.io/cc65/getting-started.html) for info on how to do that.
 
