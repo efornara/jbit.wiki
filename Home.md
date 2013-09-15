@@ -6,9 +6,10 @@ JBit
 microio
 -------
 
-* [Quick Start and Reference](http://jbit.sourceforge.net/jbdoc/qsref.html) (JBDoc)
+* [microio: Quick Start and Reference](http://jbit.sourceforge.net/jbdoc/qsref.html) (JBDoc)
 
 xv65
 ----
 
+* [xv65: Demos](https://github.com/efornara/jbit/wiki/xv65:-Demos)
 * [xv65: syscalls](https://github.com/efornara/jbit/wiki/xv65:-syscalls)
