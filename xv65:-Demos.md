@@ -36,7 +36,7 @@ I'm not experienced in writing demos, so I'm not be the best person to give out 
 
 In Unix-like operating systems, you can do a lot by using files. For example, in Linux you can access a joystick by opening "/dev/input/js0" (see joystick-api.txt in the Linux kernel documentation). Note that, at least at this stage, xv65 does not provide mapping to ioctl(2).
 
-Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from its stdin. You can PIPE, CLOSE, EXEC, FORK... to get a communication channel to it. Something like this (in C for notational convenience):
+Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from its stdin. You can PIPE, FORK, CLOSE, DUP, EXEC... to get a communication channel to it. Something like this (in C, for notational convenience):
 
     unsigned char sid_fd;
 
@@ -46,7 +46,7 @@ Instead of files and ioctl, I personally consider using processes and pipes inhe
     } sid_cmd;
 
     void sid_open() {
-        // setup sid_fd; code omitted see sys.c - test_pipe in my cc65 fork
+        // setup sid_fd; code omitted; see sys.c - test_pipe in my cc65 fork
     }
 
     void sid_send() {
@@ -61,4 +61,4 @@ You can send commands to the synthesizer like this:
 
 Note that this setup does the right thing: if you have a multicore CPU, the synthesizer can run on a different core.
 
-Anyway, these are just ideas and I'm not an expert. You're welcome to fork and experiment.
+Anyway, these are just ideas and I'm not an expert. You're welcome to experiment, and if you're missing something, you're welcome to fork.
