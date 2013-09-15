@@ -1,4 +1,4 @@
-In its selection of which functions to make available, xv65 follows **[xv6]( http://pdos.csail.mit.edu/6.828/2012/xv6.html)** fairly closely. For a description of the xv6 system interfaces see Chapter 0 here: <http://pdos.csail.mit.edu/6.828/2012/xv6/book-rev7.pdf> (~1 MB). There are some (minor) differences though, and they will be documented here.
+In its selection of which functions to make available, xv65 follows **[xv6](http://pdos.csail.mit.edu/6.828/2012/xv6.html)** fairly closely. For a description of the xv6 system interfaces see its textbook / commentary here: [book-rev7.pdf](http://pdos.csail.mit.edu/6.828/2012/xv6/book-rev7.pdf) (~1 MB, Chapter 0 is particularly relevant). There are some (minor) differences though, and they will be documented here.
 
 Note that the syscalls have no C mapping (yet?).
 
