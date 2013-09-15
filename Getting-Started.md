@@ -1,4 +1,4 @@
-First, a quick note about the naming. I use heavily **[cc65](http://oliverschmidt.github.io/cc65/)**, which is a great project, and I also use a git fork of cc65 to make available an usable development environment. That doesn't mean that xv65 is part of cc65. xv65 is also influenced by **[xv6](http://pdos.csail.mit.edu/6.828/2012/xv6.html)**, another great project, so when I had to pick a name *"xv6 5"* seemed a good one. In practical terms, this means that if you have a problem with xv65, you shouldn't bother the official maintainer(s) of cc65.
+First, a quick note about the naming. I use heavily **[cc65](http://oliverschmidt.github.io/cc65/)**, which is a great project, and I also use a git fork of cc65 to make available an usable development environment. That doesn't mean that xv65 is part of cc65. xv65 is also influenced by **[xv6](http://pdos.csail.mit.edu/6.828/2012/xv6.html)**, another great project (itself influenced by UNIX version 6), so when I had to pick a name *"xv6 5"* seemed a good one. In practical terms, this means that if you have a problem with xv65, you shouldn't bother the official maintainer(s) of cc65.
 
 With that aside, let's begin. I assume you are a C programmer and you are working on a Linux (I use debian stable).
 
@@ -11,7 +11,7 @@ Get the source:
 
 Enter into the native directory and compile the xv65 simulator:
 
-    cd native
+    cd jbit/native
     make
 
 If you are missing the development package for *ncurses* you can either install it and try again or you can edit the Makefile and comment out the offending lines:
@@ -44,6 +44,7 @@ Get my version of cc65:
 
 Compile it:
 
+    cd cc65
     make
 
 Enter into the xv65 samples directory and compile the samples:
