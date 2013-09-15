@@ -51,7 +51,7 @@ Enter into the xv65 samples directory and compile the samples:
     cd samples/xv65
     make
 
-Try that everything when well:
+Try that everything went well:
 
     jbit hello.jb
 
@@ -88,7 +88,7 @@ And you can read a char from (the address) 512 like this:
 
     char c = *(char*)512;
 
-But reading from 512 in xv65 is not very useful (you always get 0, no matter what you write into it). So, let's try what happens when you write into 512. Edit first.c:
+But reading from 512 in xv65 is not very useful (you always get 0, no matter what you write into it). So, let's see what happens when you write into 512. Edit first.c:
 
     void main() {
         *(char*)512 = 65;
@@ -99,7 +99,7 @@ Compile it and run it:
     make first.jb
     jbit first.jb
 
-If you look carefully at the prompt, you should see the letter A. If you know your ASCII, you might know that 65 is the code for A. This was another way you could have written 65 into 512.
+If you look carefully before the prompt, you should see the letter A. If you know your ASCII, you might know that 65 is the code for A. This was another way you could have written 65 into 512.
 
     *(char *)512 = 'A';
 
@@ -115,7 +115,7 @@ Every time you write into 512, a character is written to the standard output. Yo
 Headers
 -------
 
-I don't known about you, but when I first studied C, the header line looked weird. Then I've learned that stdio.h just contains a bunch of definitions: it's just a normal file. Then I've learned that I was right the first time: the compiler is allowed to treat standard header files differently. My guess would be that no compiler bothers to treat them differently anyway, and, if they really need to treat them differently, they rely on a pragma somewhere. So maybe you can trick your compiler to treat your non-standard header files as standard header files. So maybe in theory I was right the first time and in practice I was right the second time. Anyway, you can include xv65.h to get a bunch of defines (just numeric constants; no functions).
+I don't known about you, but when I first studied C, the header line looked weird. Then I learned that stdio.h just contains a bunch of definitions: it's just a normal file. Then I learned that I was right the first time: the compiler is allowed to treat standard header files differently. My guess would be that no compiler bothers to treat them differently anyway, and, if they really need to treat them differently, they rely on a pragma somewhere. So maybe you can trick your compiler to treat your non-standard header files as standard header files. So maybe in theory I was right the first time and in practice I was right the second time. Anyway, you can include xv65.h to get a bunch of defines (just numeric constants; no functions).
 
     #include <xv65.h>
     void main() {
@@ -129,7 +129,7 @@ Requests
 
 The "device" xv65 is connected to is the host operating system. When you write into PUTCHAR, xv65 is calling the host putchar() behind the scenes. As you might know or expect, a modern operating system offers thousands of functions. That doesn't mean that xv65 has thousands of registers! In fact, PUTCHAR is an exception (it's too high level, provided mostly as a convenience) and the functions mapped are about 20. Surprisingly, these 20 or so functions are quite expressive. Now, if you really want to rush ahead and check that, yes, the majordomo was indeed the murderer, here is the link to the [last page](https://github.com/efornara/jbit/wiki/xv65:-syscalls).
 
-If you are still reading, here is how you send a *request* to xv65. You write the function tag, syscall identifier, request type or whatever you prefer to call it into REQPUT, followed by its arguments. Since some requests have variable length, you need to write something into REQEND to signal that the request is complete.
+If you are still reading, here is how you send a *request* in xv65. You write the function tag, syscall identifier, request type or whatever you prefer to call it into REQPUT, followed by its arguments. Since some requests have variable length, you need to write something into REQEND to signal that the request is complete.
 
     *(char*)REQPUT = REQ_SLEEP;
     *(char*)REQPUT = 10;
