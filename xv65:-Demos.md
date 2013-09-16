@@ -29,13 +29,6 @@ Escape codes often embed decimal numbers that can be a pain to format in 6502 as
 
 writes the characters '1', '0', '0' to stdout. Just like PUTCHAR, PUTUINT8 is buffered.
 
-Random Numbers
---------------
-
-The register RANDOM has been imported from microio, here is its (admittedly terse) specification:
-
-On read: get a random number <= n (255 by default). On write: set n (if > 0), or swap the number generator (if == 0). There are two number generators: one (used by default) is initialized using the time at the start of the program, the other is initialized with a constant.
-
 Unix
 ----
 
@@ -68,6 +61,6 @@ A fragment like this would then be used to send commands to the synthesizer:
 
 Of course on a real demo you might want to batch multiple SID commands and issue a single WRITE request.
 
-Note that this setup does the right thing: if you have a multicore CPU, the operating system can schedule the synthesizer to run on a different core. Where can you find a SID synthesizer that takes its commands from stdin? I couldn't, so I wrote my trivial interface to [resid](http://www.zimmers.net/anonftp/pub/cbm/crossplatform/emulators/resid/index.html). You can find it here: **[sidpipe](https://github.com/efornara/sidpipe)**.
+Note that this setup does the right thing: if you have a multicore CPU, the operating system can schedule the synthesizer to run on a different core. Where can you find a SID synthesizer that takes its commands from stdin? I couldn't find it, so I wrote my trivial interface to [resid](http://www.zimmers.net/anonftp/pub/cbm/crossplatform/emulators/resid/index.html) myself. You can find it here: **[sidpipe](https://github.com/efornara/sidpipe)**.
 
 Anyway, these are just ideas and I'm not an expert. You're welcome to experiment, and if you're missing something, you're welcome to fork.
