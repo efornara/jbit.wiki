@@ -12,5 +12,6 @@ microio
 xv65
 ----
 
+* [xv65: MicroIO](https://github.com/efornara/jbit/wiki/xv65:-MicroIO)
 * [xv65: Demos](https://github.com/efornara/jbit/wiki/xv65:-Demos)
 * [xv65: syscalls](https://github.com/efornara/jbit/wiki/xv65:-syscalls)
