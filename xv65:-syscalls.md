@@ -34,12 +34,12 @@ There are few syscalls to get info about the process starting environment:
 * ARGV
 * ENV
 
-Also, TIME seemed too easy and too useful not to implement. Unlike in xv6, in xv65 UNLINK cannot be used to remove directories, so RMDIR has been implemented.
+Also, two additional syscalls are available.
 
 * TIME
 * RMDIR
 
-ARGC, ARGV and ENV are a mechanism .
+TIME seemed too easy and too useful not to implement. Unlike in xv6, in xv65 UNLINK cannot be used to remove directories, so RMDIR has been implemented.
 
 Not Implemented
 ---------------
@@ -49,4 +49,4 @@ Not Implemented
 * UPTIME
 * LINK
 
-Unless (until?) xv65 gets memory protection, SBRK is not useful. MKNOD and UPTIME are more oriented toward administrators. At least at this stage, LINK is not supported. RENAME could have been easily implemented as well. The line had to be drawn somewhere. As a guideline, I've used a typical, high-level, non-specialized use case: creating a temporary directory, entering into it, creating a few temporary regular files and cleaning up afterwards. Scenarios like this are easily and directly supported. For more complex scenarios (e.g. creating devices and symbolic links), you can of course still FORK and EXEC to invoke mknod(1), uptime(1), link(1), mv(1), ls(1), etc... if you need the missing functionality.
+Unless (until?) xv65 gets memory protection, SBRK is not useful. MKNOD and UPTIME are more oriented toward administrators. At least at this stage, LINK is not supported. RENAME could have been easily implemented as well. The line had to be drawn somewhere. As a guideline, I've used a typical, high-level, non-specialized use case: creating a temporary directory, entering into it, creating a few temporary regular files and cleaning up afterwards. Scenarios like this are easily and directly supported. For more complex scenarios (e.g. creating devices and symbolic links), you can of course still FORK and EXEC to invoke mknod(1), uptime(1), link(1), mv(1), ls(1), etc...
