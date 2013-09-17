@@ -1,19 +1,15 @@
 Binaries
 --------
 
-**jbit.exe**
+**[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/jbit.exe/download)** (~100K)
 
 JBit targets Linux and other UNIX-like operating systems, so in Windows you only get a very limited simulator (it comes with just the tty device).
 
-Download Link: **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/jbit.exe/download)** (~100K).
-
 It is cross-compiled on debian and tested on wine, so it might not work. An old version was tested on a real Windows machine and worked fine, though.
 
-**cc65-jbit.zip**
+**[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/Native/cc65-jbit.zip/download)** (~500K)
 
 Support files for cc65 that can be used to compile JB files.
-
-Download Link: **[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/Native/cc65-jbit.zip/download)** (~500K).
 
 I assume you have the *standard distribution* of [cc65](http://oliverschmidt.github.io/cc65/index.html) working on Windows, i.e., you can get a prompt from where you can start ca65, cl65, etc... See [Getting Started](http://oliverschmidt.github.io/cc65/getting-started.html) for info on how to do that.
 
@@ -67,7 +63,7 @@ Generate the JB file:
 
     cl65 -t none -C jbit.cfg -o smile.jb header.s smile.s
 
-Copy the generated JB file to a mobile phone and, from within the [JBit MIDLet](http://jbit.sourceforge.net/download.html), use the Files module to import it.
+Copy the generated JB file to a mobile phone and, from within the JBit MIDLet, use the Files module to import it.
 
 The tty Device
 -------------------
