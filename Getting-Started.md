@@ -16,9 +16,10 @@ Enter into the native directory and compile the xv65 simulator:
 
 If you are missing the development package for *ncurses* you can either install it and try again or you can edit the Makefile and comment out the offending lines:
 
-    # comment out if you don't have ncurses
-    LIBS += -lncurses
+    # microio: comment out if you don't have ncurses
+    #          on BSD replace -lncurses with -lcurses
     OBJS += microio.o
+    LIBS += -lncurses
 
 If everything went well, you should now be able to invoke the simulator:
 
