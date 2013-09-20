@@ -1,3 +1,5 @@
+Some information in the wiki might be out of date. Please refer to the **[README](https://github.com/efornara/jbit)** as the main source of information.
+
 JBit
 ----
 
