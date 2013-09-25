@@ -1,13 +1,13 @@
 Binaries
 --------
 
-**[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/jbit.exe/download)** (~100K)
+**[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/v1.2/jbit.exe/download)** (~130K)
 
 JBit targets Linux and other UNIX-like operating systems, so in Windows you only get a very limited simulator (it comes with just the tty device).
 
 It is cross-compiled on debian and tested on wine, so it might not work. An old version was tested on a real Windows machine and worked fine, though.
 
-**[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/Native/cc65-jbit.zip/download)** (~500K)
+**[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/Native/v1.1/cc65-jbit.zip/download)** (~500K)
 
 Support files for cc65 that can be used to compile JB files.
 
