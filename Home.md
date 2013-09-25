@@ -5,6 +5,7 @@ JBit
 
 * [Getting Started](https://github.com/efornara/jbit/wiki/Getting-Started)
 * [Windows](https://github.com/efornara/jbit/wiki/Windows)
+* [jbit(1)](http://efornara.github.io/jbit/jbit.1.html)
 
 microio
 -------
