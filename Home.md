@@ -1,5 +1,7 @@
 Some information in the wiki might be out of date. Please refer to the **[README](https://github.com/efornara/jbit)** as the main source of information.
 
+**[jbit 1.2 WebApp Preview](http://jbit.sourceforge.net/webapp/1.2/index.html)** - Switch to the "next" branch for the code.
+
 JBit
 ----
 
