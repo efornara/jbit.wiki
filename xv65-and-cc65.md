@@ -23,7 +23,7 @@ If you are missing the development package for *ncurses* you can either install 
 
 If everything went well, you should now be able to invoke the simulator:
 
-    ./jbit ../samples/xv65/hello.jb
+    ./jbit ../samples/hello.asm
 
 and get the following:
 
@@ -31,8 +31,8 @@ and get the following:
 
 The executable is self-contained, so, if you prefer, copy it somewhere in your path. You should then be able to run it from anywhere:
 
-    cd ../samples/xv65
-    jbit hello.jb
+    cd ../samples
+    jbit hello.asm
 
 From now on, I will assume that you have jbit in your path.
 
@@ -56,6 +56,8 @@ Enter into the xv65 samples directory and compile the samples:
 Try that everything went well:
 
     jbit hello.jb
+
+If you already have cc65 installed and you are already familiar with it, you can get the jbit support files (xv65.cfg, xv65.lib, etc...) here: <http://sourceforge.net/projects/jbit/files/jbit/Native/v1.2/cc65-jbit.zip/download>. A target that should work is sim6502.
 
 First program
 -------------
@@ -117,9 +119,9 @@ Every time you write into 512, a character is written to the standard output. Yo
 Headers
 -------
 
-I don't known about you, but when I first studied C, the header line looked weird. Then I learned that stdio.h just contains a bunch of definitions: it's just a normal file. Then I learned that I was right the first time: the compiler is allowed to treat standard header files differently. My guess would be that no compiler bothers to treat them differently anyway, and, if they really need to treat them differently, they rely on a pragma somewhere. So maybe you can trick your compiler to treat your non-standard header files as standard header files. So maybe in theory I was right the first time and in practice I was right the second time. Anyway, you can include xv65.h to get a bunch of defines (just numeric constants; no functions).
+I don't known about you, but when I first studied C, the header line looked weird. Then I learned that stdio.h just contains a bunch of definitions: it's just a normal file. Then I learned that I was right the first time: the compiler is allowed to treat standard header files differently. My guess would be that no compiler bothers to treat them differently anyway, and, if they really need to treat them differently, they rely on a pragma somewhere. So maybe you can trick your compiler to treat your non-standard header files as standard header files. So maybe in theory I was right the first time and in practice I was right the second time. Anyway, you can include _xv65.h to get a bunch of defines (just numeric constants; no functions).
 
-    #include <xv65.h>
+    #include <_xv65.h>
     void main() {
         *(char*)PUTCHAR = 'X';
     }
