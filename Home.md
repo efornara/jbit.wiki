@@ -4,7 +4,7 @@
 ## Pages
 
 * [Windows](https://github.com/efornara/jbit/wiki/Windows) - Use jbit in Windows (EXE available).
-* [xv65 and cc65](https://github.com/efornara/jbit/wiki/xv65-and-cc65) - Getting started programming in C with xv65 and cc65.
+* [xv65 and cc65](https://github.com/efornara/jbit/wiki/xv65-and-cc65) - Getting started programming the xv65 device in C with cc65.
 * [xv65: MicroIO](https://github.com/efornara/jbit/wiki/xv65:-MicroIO) - Subset of MicroIO implemented by xv65.
 * [xv65: Demos](https://github.com/efornara/jbit/wiki/xv65:-Demos) - Hints on writing demos with xv65.
 * [xv65: syscalls](https://github.com/efornara/jbit/wiki/xv65:-syscalls) - List of supported syscalls.
