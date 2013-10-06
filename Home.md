@@ -1,13 +1,11 @@
-Some information in the wiki might be out of date. Please refer to the **[README](https://github.com/efornara/jbit)** as the main source of information.
-
-**[jbit 1.2 WebApp Preview](http://jbit.sourceforge.net/webapp/1.2/index.html)** - Switch to the "next" branch for the code.
-
 JBit
 ----
 
-* [Getting Started](https://github.com/efornara/jbit/wiki/Getting-Started)
-* [Windows](https://github.com/efornara/jbit/wiki/Windows)
-* [jbit(1)](http://efornara.github.io/jbit/jbit.1.html)
+* **[Try It](http://jbit.sourceforge.net/webapp/1.2/index.html)** - Run the JavaScript version of JBit in a (modern) web browser. Requires IE8+.
+* [xv65 and cc65](https://github.com/efornara/jbit/wiki/xv65-and-cc65) - Getting started programming in C with xv65 and cc65.
+* [Windows](https://github.com/efornara/jbit/wiki/Windows) - Use jbit in Windows (.EXE available).
+* [jbit(1)](http://efornara.github.io/jbit/jbit.1.html) - The manual page.
+* [J2ME](http://jbit.sourceforge.net/) - The original version of JBit. Site optimized for feature phones.
 
 microio
 -------
