@@ -1,13 +1,13 @@
 Binaries
 --------
 
-Create a empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/v1.2/jbit.exe/download)** (~130K) into it.
+Create an empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/Native/v1.2/jbit.exe/download)** (~130K) into it.
 
 From now on, I assume you are using the command prompt and this is your current directory.
 
 JBit targets Linux and other UNIX-like operating systems, so in Windows you only get a limited version of the simulator (it only supports the stdout device).
 
-I should mention that the executable is cross-compiled using mingw32 on debian and only briefly tested on wine before release. An old version was tested on a real Windows machine and worked fine, though.
+I should mention that the executable is cross-compiled using mingw32 on debian and only briefly tested on [wine](http://www.winehq.org/) before release. An old version was tested on a real Windows machine and worked fine, though.
 
 Assembly (jbit)
 ---------------
@@ -36,11 +36,11 @@ Whichever version you prefer, you can run it with:
 
     jbit testjbit.asm
 
-jbit supports more than one "device". To see which device your version of jbit can simulate, type:
+jbit supports more than one "device". To see which devices your version of jbit can simulate, type:
 
     jbit -d ?
 
-In Windows, it's only stdout. You can still write programs for other devices, though. Please, refer to [jbit(1)](http://efornara.github.io/jbit/jbit.1.html), in particular the IO2 section.
+In Windows, it is only stdout. You can still write programs for other devices, though. Please, refer to [jbit(1)](http://efornara.github.io/jbit/jbit.1.html), in particular the IO2 section.
 
 Installing cc65
 ---------------
@@ -95,7 +95,7 @@ Run the simulator:
 xv65.lib includes a version of write(2) that relies on facilities only available on the xv65 device. What this means is that to use functions like printf(1), you have to override the version of write(2) provided by xv65.lib:
 
     #include <stdio.h>
-    #include <_xv65.h>
+    #include "_xv65.h"
     int __fastcall__ write (int, const void* buf, unsigned count) {
         const char *s = (const char *)buf;
         unsigned i;
