@@ -28,7 +28,7 @@ A tweet bot running a short program on demand should also be feasible. An SMS bo
 JBDoc
 -----
 
-The most common question I get is: "when will you write some more documentation?". I should probably blog about that too. Here is my wishlist that I am pretty sure will never come true:
+The most common question I get is: "When will you write some more documentation?". I should probably blog about that too. Here is my wishlist that I am pretty sure will never come true:
 
 * Set A: 6502 Programming and Reference. Data Structures (structs, vectors, lists, trees).
 * Set B: IO2 Programming and Reference.
@@ -40,6 +40,7 @@ Also:
 
 * Native: Win32/X11 MicroIO device emulation.
 * Javascript: IO2 device emulation using HTML5 Canvas.
+* IO2: RecordSet support (load/save records on the Store).
 * IO2: PMIDGEN request - a midi encoder.
 * IO2: Drawing primitives.
 * Raspberry Pi: A jbit/cc65 micro distribution.
