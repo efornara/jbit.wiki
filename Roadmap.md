@@ -27,8 +27,8 @@ This is a young code base, so the focus is mostly on bug fixing and consolidatio
 JBDoc
 =====
 
-JBDoc is here to stay. There are nicer alternatives (markdown for example seems very nice), but the focus of JBDoc on feature phones is invaluable. Some feature phones cannot read text files, and moderately large HTML pages are known to crash their browser. It goes without saying that a mechanism to download technical documentation and conveniently read it off-line on a feature phone is essential for JBit. Apart for jbit(1), that includes future documentation for xv65. 
+JBDoc is here to stay. There are nicer alternatives (markdown for example seems very nice), but the focus of JBDoc on feature phones is invaluable. Some feature phones cannot read text files, and moderately large HTML pages are known to crash their browser. It goes without saying that a mechanism to download technical documentation and conveniently read it off-line on a feature phone is essential for JBit. Apart from [jbit(1)](http://efornara.github.io/jbit/jbit.1.html), that includes future documentation for xv65. 
 
-Beside the the usual playing around with the directory structure to prepare for the merge, changing the jbdoc format to integrate it with the asm format and to gain the ability to interleave documentation and code would be very nice.
+Beside the the usual playing around with the directory structure to prepare for the merge, changing the jbdoc format to integrate better with the asm format and to gain the ability to interleave documentation and code would be very nice.
 
 Some new documentation would also be nice.
