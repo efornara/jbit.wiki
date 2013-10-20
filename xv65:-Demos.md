@@ -17,7 +17,7 @@ If you want to find out more about which codes you can use, you can send an ENV 
     .word 6
     .byte "TERM", 0
 
-Note that I'm using a small buffer (6 bytes) because I only need to make sure that TERM  is equal to "xterm". If you need to be more flexible, REQ_ENV returns how much space you need in REQDAT.
+Note that I'm using a small buffer (6 bytes) because I only need to make sure that TERM  is equal to "xterm". If you need to be more flexible, ENV returns how much space you need in REQDAT.
 
 Printing Bytes
 --------------
@@ -32,11 +32,11 @@ writes the characters '1', '0', '0' to stdout. Just like PUTCHAR, PUTUINT8 is bu
 Unix
 ----
 
-I'm not experienced in writing demos, so I'm not be the best person to give out advice. However, if you have a Windows background, it might not be apparent how you can get certain effects. here are some tips.
+I'm not experienced in writing demos, so I'm not be the best person to give out advice. However, if you have a Windows background, it might not be apparent to you how you can get certain effects. here are some tips.
 
 In Unix-like operating systems, you can do a lot by using files. For example, in Linux you can access a joystick by opening "/dev/input/js0" (see [joystick-api.txt](https://github.com/torvalds/linux/blob/master/Documentation/input/joystick-api.txt) in the Linux kernel documentation). Note that, at least at this stage, xv65 does not provide mapping to ioctl(2).
 
-Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from stdin. You can PIPE, FORK, CLOSE, DUP, EXEC... to get a communication channel to the synthesizer. Something like this (in C, for notational convenience; sys.c is [here](https://github.com/efornara/cc65/blob/master/samples/xv65/sys.c)):
+Instead of files and ioctl, I personally consider using processes and pipes inherently cleaner and more portable. Suppose you have a native, high-quality SID synthesizer that takes its commands from stdin. You can PIPE, FORK, CLOSE, DUP, EXEC... to get a communication channel to the synthesizer. Something like this (in C, for notational convenience; testsys.c is [here](https://github.com/efornara/cc65/blob/master/samples/xv65/testsys.c)):
 
     unsigned char sid_fd;
 
@@ -46,7 +46,7 @@ Instead of files and ioctl, I personally consider using processes and pipes inhe
     } sid_cmd;
 
     void sid_open() {
-        // setup sid_fd; code omitted; see test_pipe in sys.c
+        // setup sid_fd; code omitted; see test_pipe in testsys.c
     }
 
     void sid_send() {
