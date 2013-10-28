@@ -38,11 +38,13 @@ The most common question I get is: "When will you write some more documentation?
 Also:
 -----
 
+* J2ME: A new gamekit.
 * Native: Win32/X11 MicroIO device emulation.
+* Javascript: A (limited) version for mobile phones.
 * Javascript: IO2 device emulation using HTML5 Canvas.
 * IO2: RecordSet support (load/save records on the Store).
 * IO2: PMIDGEN request - a midi encoder.
 * IO2: Drawing primitives.
-* Raspberry Pi: A jbit/cc65 micro distribution.
+* ~~Raspberry Pi: A jbit/cc65 micro distribution~~ [done](https://github.com/efornara/jbit/wiki/Raspberry-Pi).
 * Math coprocessor inside the IO chip.
 * ...
