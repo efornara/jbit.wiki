@@ -4,7 +4,7 @@
 ## Pages
 
 * [Windows](https://github.com/efornara/jbit/wiki/Windows) - Use jbit on Windows (EXE available).
-* [Raspberry Pi](https://github.com/efornara/jbit/wiki/Raspberry-Pi) - Use jbit on a Raspberry Pi (8MB SD card available).
+* [Raspberry Pi](https://github.com/efornara/jbit/wiki/Raspberry-Pi) - Use jbit on a Raspberry Pi (8MB SD card image available).
 * [xv65 and cc65](https://github.com/efornara/jbit/wiki/xv65-and-cc65) - Getting started programming the xv65 device in C with cc65.
 * [xv65: MicroIO](https://github.com/efornara/jbit/wiki/xv65:-MicroIO) - Subset of MicroIO implemented by xv65.
 * [xv65: Demos](https://github.com/efornara/jbit/wiki/xv65:-Demos) - Hints on writing demos with xv65.
