@@ -6,7 +6,7 @@ An SD Card image for Raspberry Pi is available. It targets small SD cards (8MB) 
 
 2. Uncompress the zip content into a FAT formatted SD card. There is no need for extra partitions; a single FAT partition is fine.
 
-3. If you have a non-PAL composite TV, edit `config.txt`. For details, see [here](http://elinux.org/RPiconfig).
+3. If you have a non-PAL composite TV, edit `config.txt`. If you have a PAL composite TV or an HDMI TV, you shouldn't need to do anything. For details, see [here](http://elinux.org/RPiconfig).
 
 4. If you have a UK keyboad (or are willing to live with the wrong mapping), you don't have to do anything; otherwise, see Configuration below.
 
