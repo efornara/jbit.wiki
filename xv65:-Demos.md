@@ -61,6 +61,6 @@ A fragment like this would then be used to send commands to the synthesizer:
 
 Of course on a real demo you might want to batch multiple SID commands and issue a single WRITE request.
 
-Note that this setup does the right thing: if you have a multicore CPU, the operating system can schedule the synthesizer to run on a different core. Where can you find a SID synthesizer that takes its commands from stdin? I couldn't find it, so I wrote my trivial interface to [reSID](http://www.zimmers.net/anonftp/pub/cbm/crossplatform/emulators/resid/index.html) myself. You can find it here: **[sidpipe](https://github.com/efornara/sidpipe)**.
+Note that this setup does the right thing: if you have a multicore CPU, the operating system can schedule the synthesizer to run on a different core. Where can you find a SID synthesizer that takes its commands from stdin? I couldn't find it, so I wrote my trivial interface to [reSID](http://www.zimmers.net/anonftp/pub/cbm/crossplatform/emulators/resid/index.html) myself. You can find it here: **[sidpipe.cpp](https://github.com/efornara/jbit/blob/next/tools/sidpipe.cpp)**.
 
 Anyway, these are just ideas and I'm not an expert. You're welcome to experiment, and if you're missing something, you're welcome to fork.
