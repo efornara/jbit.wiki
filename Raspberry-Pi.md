@@ -24,6 +24,8 @@ To run a program, use jbit:
 
     jbit hello
 
+The C supported by cc65 is fairly close to ANSI C. Its main limitation is the lack of support for floating point numbers. More information about cc65 can be found [here](http://oliverschmidt.github.io/cc65/).
+
 ## Store
 
 *IMPORTANT: Every file you create and every change you make to the system is lost when you power off your Raspberry Pi.*
