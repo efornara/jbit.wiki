@@ -2,7 +2,7 @@ An SD Card image for Raspberry Pi is available. It targets small SD cards (8MB) 
 
 ## Installation
 
-1. Download the SD card image from [here](http://sourceforge.net/projects/jbit/files/jbit/Resources/rpi-vfat.zip/download).
+1. Download the SD card image from [here](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/rpi-vfat.zip/download).
 
 2. Uncompress the zip content into a FAT formatted SD card. There is no need for extra partitions; a single FAT partition is fine.
 
