@@ -9,8 +9,7 @@
 * [xv65: MicroIO](https://github.com/efornara/jbit/wiki/xv65:-MicroIO) - Subset of MicroIO implemented by xv65.
 * [xv65: Demos](https://github.com/efornara/jbit/wiki/xv65:-Demos) - Hints on writing demos with xv65.
 * [xv65: syscalls](https://github.com/efornara/jbit/wiki/xv65:-syscalls) - List of supported syscalls.
-* [Roadmap](https://github.com/efornara/jbit/wiki/Roadmap) - Stuff that is likely to happen sooner or later.
-* [Wishlist](https://github.com/efornara/jbit/wiki/Wishlist) - Stuff that might never happen.
+* [Roadmap](https://github.com/efornara/jbit/wiki/Roadmap-2014) - A tentative roadmap.
 
 ## Links
 
