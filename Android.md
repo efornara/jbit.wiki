@@ -38,7 +38,7 @@ A minimal installation of kbox can be quite small and can easily fit in the inte
 
 The installation of jbit is similar to the above:
 
-    vbox$ cp /mnt/sdcard/Download/jbit-android-arm.bin /bin/jbit
+    vbox$ cp /android_root/mnt/sdcard/Download/jbit-android-arm.bin /bin/jbit
     vbox$ chmod 700 /bin/jbit
 
 Since jbit is linked with the bionic runtime, it should play well with the kbox fakeroot environment.
@@ -46,7 +46,7 @@ Since jbit is linked with the bionic runtime, it should play well with the kbox 
 Using cc65
 ----------
 
-I assumed you are working in a kbox environment.
+I assume you are working in a kbox environment.
 
 Download **[cc65-android-arm.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm.tar.gz/download)** (~1.4M) into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
 
@@ -54,7 +54,7 @@ To avoid having to modify the provided environment script, uncompress it in /opt
 
     vbox$ mkdir /opt
     vbox$ cd /opt
-    opt$ tar xzf /mnt/sdcard/Download/cc65-android-arm.tar.gz
+    opt$ tar xzf /android_root/mnt/sdcard/Download/cc65-android-arm.tar.gz
 
 To use cc65, set a few environment variables:
 
