@@ -4,6 +4,7 @@
 ## Pages
 
 * [Windows](https://github.com/efornara/jbit/wiki/Windows) - Use jbit on Windows (EXE available).
+* [Android](https://github.com/efornara/jbit/wiki/Android) - Use jbit on a ARM Android phone/tablet (1.6+).
 * [Raspberry Pi](https://github.com/efornara/jbit/wiki/Raspberry-Pi) - Use jbit on a Raspberry Pi (8MB SD card image available).
 * [xv65 and cc65](https://github.com/efornara/jbit/wiki/xv65-and-cc65) - Getting started programming the xv65 device in C with cc65.
 * [xv65: MicroIO](https://github.com/efornara/jbit/wiki/xv65:-MicroIO) - Subset of MicroIO implemented by xv65.
