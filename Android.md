@@ -5,7 +5,7 @@ Minimal usage
 
 In this page, I assume that you have installed Jack Palevich's terminal. Other (good) terminals should also work.
 
-Download **[jbit-android-arm.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/jbit-android-arm.bin/download)** (~157K) into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
+Download **[jbit-android-arm-pie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/jbit-android-arm-pie.bin/download)** (~157K) for Android 4.1+, or **[jbit-android-arm-nopie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/jbit-android-arm-nopie.bin/download)** (~149K) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
 
 From the terminal, go to a directory where you can make files executable:
 
@@ -14,8 +14,8 @@ From the terminal, go to a directory where you can make files executable:
 
 Copy jbit there and change its permissions:
 
-    u0_a51@android:/data/data/jackpal.androidterm/app_HOME $ cat /mnt/sdcard/Download/jbit-android-arm.bin >jbit
-    u0_a51@android:/data/data/jackpal.androidterm/app_HOME $ chmod 700 jbit
+    ...app_HOME $ cat /mnt/sdcard/Download/jbit-android-arm-pie.bin >jbit
+    ...app_HOME $ chmod 700 jbit
 
 Switch to an editor capable of creating ASCII text files and create, for example, a program named /mnt/sdcard/tmp/hello.txt:
 
@@ -26,7 +26,7 @@ Switch to an editor capable of creating ASCII text files and create, for example
 
 Switch back to the terminal and run it:
 
-    u0_a51@android:/data/data/jackpal.androidterm/app_HOME $ ./jbit /mnt/sdcard/tmp/hello.txt
+    ...app_HOME $ ./jbit /mnt/sdcard/tmp/hello.txt
     X
 
 Using kbox
@@ -38,23 +38,23 @@ A minimal installation of kbox can be quite small and can easily fit in the inte
 
 The installation of jbit is similar to the above:
 
-    vbox$ cp /android_root/mnt/sdcard/Download/jbit-android-arm.bin /bin/jbit
+    vbox$ cp /android_root/mnt/sdcard/Download/jbit-android-arm-pie.bin /bin/jbit
     vbox$ chmod 700 /bin/jbit
 
 Since jbit is linked with the bionic runtime, it should play well with the kbox fakeroot environment.
 
-Using cc65
-----------
+Using cc65 (with kbox)
+----------------------
 
 I assume you are working in a kbox environment.
 
-Download **[cc65-android-arm.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm.tar.gz/download)** (~1.4M) into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
+Download **[cc65-android-arm-pie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-pie.tar.gz/download)** (~1.4M) for Android 4.1+, or **[cc65-android-arm-nopie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-nopie.tar.gz/download)** (~1.4M) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
 
 To avoid having to modify the provided environment script, uncompress it in /opt:
 
     vbox$ mkdir /opt
     vbox$ cd /opt
-    opt$ tar xzf /android_root/mnt/sdcard/Download/cc65-android-arm.tar.gz
+    opt$ tar xzf /android_root/mnt/sdcard/Download/cc65-android-arm-pie.tar.gz
 
 To use cc65, set a few environment variables:
 
@@ -80,3 +80,35 @@ By default, this version of cc65 targets xv65, and, to save space, most of the r
     vbox$ cp hello /mnt/sdcard/tmp/hello.prg
 
 You can now run the resulting hello.prg with an C64 emulator like Frodo.
+
+Using cc65 (without kbox)
+-------------------------
+
+On old phones, using kbox might not be an option. You can still using cc65, but the installation procedure is a little more involved.
+
+Download busybox-armv5l from (https://busybox.net/downloads/binaries/) and use it to uncompress the archive:
+
+    ...app_HOME $ cat /mnt/sdcard/Download/busybox-armv5l >busybox
+    ...app_HOME $ chmod 700 busybox
+    ...app_HOME $ ./busybox tar xzf /mnt/sdcard/Download/cc65-android-arm-pie.tar.gz
+
+You should then edit cc65/vars to change /opt/cc65 into something like /data/data/jackpal.androidterm/app_HOME/cc65:
+
+    ...app_HOME $ ./busybox vi cc65/vars
+
+To use cc65, you can now type:
+
+    ...app_HOME $ . cc65/vars
+
+It might be a good idea to move busybox and jbit into the cc65/bin directory:
+
+    ...app_HOME $ mv busybox cc65/bin
+    ...app_HOME $ mv jbit cc65/bin
+
+and maybe create a couple of links:
+
+    ...app_HOME $ cd cc65/bin
+    ...bin $ ln -s busybox vi
+    ...bin $ ln -s busybox cp
+
+Tested on a real Android 2.2 phone and on the Android 1.6 emulator.
