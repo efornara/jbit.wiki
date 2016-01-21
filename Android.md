@@ -1,4 +1,4 @@
-A version of jbit compiled for Android is available. It should work on any ARM Android version 1.6 or later. Tested on Jelly Bean and Lollipop.
+A version of jbit compiled for Android is available. It should work on any ARM Android version 1.6 or later.
 
 Minimal usage
 -------------
@@ -34,7 +34,7 @@ Using kbox
 
 Bare Android can be quite inconvenient, so I recommend using a more powerful environment like kbox, and maybe an advanced soft keyboard like the Hacker's Keyboard.
 
-A minimal installation of kbox can be quite small and can easily fit in the internal memory of a low-end phone. To install it, follow the instructions that you can find [here](http://www.kevinboone.net/kbox3.html). Previous versions of kbox should also work.
+A minimal installation of kbox can be quite small and can easily fit in the internal memory of a low-end phone. To install it, follow the instructions that you can find [here](http://www.kevinboone.net/kbox3.html) (kbox3). Previous versions of kbox should also work.
 
 The installation of jbit is similar to the above:
 
@@ -46,9 +46,9 @@ Since jbit is linked with the bionic runtime, it should play well with the kbox 
 Using cc65 (with kbox)
 ----------------------
 
-I assume you are working in a kbox environment.
+Here I assume you are working in a kbox environment.
 
-Download **[cc65-android-arm-pie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-pie.tar.gz/download)** (~1.4M) for Android 4.1+, or **[cc65-android-arm-nopie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-nopie.tar.gz/download)** (~1.4M) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
+Download **[cc65-android-arm-pie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-pie.tar.gz/download)** (~1.1M) for Android 4.1+, or **[cc65-android-arm-nopie.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-arm-nopie.tar.gz/download)** (~1.1M) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
 
 To avoid having to modify the provided environment script, uncompress it in /opt:
 
@@ -79,14 +79,18 @@ By default, this version of cc65 targets xv65, and, to save space, most of the r
     vbox$ cl65 -t c64 hello.c
     vbox$ cp hello /mnt/sdcard/tmp/hello.prg
 
-You can now run the resulting hello.prg with an C64 emulator like Frodo.
+You can now run the resulting hello.prg with a C64 emulator like Frodo.
+
+The remaining runtimes are in **[cc65-android-extra.tar.gz](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-android-extra.tar.gz/download)** (~6.7M).
+
+Tested on Jelly Bean and Lollipop.
 
 Using cc65 (without kbox)
 -------------------------
 
-On old phones, using kbox might not be an option. You can still using cc65, but the installation procedure is a little more involved.
+On old phones, using kbox might not be an option. You can still use cc65, but the installation procedure is a little more involved.
 
-Download busybox-armv5l from (https://busybox.net/downloads/binaries/) and use it to uncompress the archive:
+Download busybox-armv5l from https://busybox.net/downloads/binaries/ and use it to uncompress the archive:
 
     ...app_HOME $ cat /mnt/sdcard/Download/busybox-armv5l >busybox
     ...app_HOME $ chmod 700 busybox
