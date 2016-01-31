@@ -1,4 +1,4 @@
-A version of jbit compiled for Android is available. It should work on any ARM Android version 1.5 or later.
+Versions of jbit compiled for Android are available. They should work on any Android version 1.5 or later (for ARM, 2.3 for X86/MIPS). The static versions should also work on most Linux distributions. 
 
 In this page, I assume that you have installed Jack Palevich's terminal. Other (good) terminals should also work.
 
