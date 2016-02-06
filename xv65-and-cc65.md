@@ -57,7 +57,7 @@ Try that everything went well:
 
     jbit hello.jb
 
-If you already have cc65 installed and you are already familiar with it, you can get the jbit support files (xv65.cfg, xv65.lib, etc...) here: [cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-jbit.zip/download). The target none should work.
+If you already have cc65 installed and you are already familiar with it, you can get the jbit support files (xv65.cfg, xv65.lib, etc...) here: [cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.0.1/cc65-jbit.zip/download). The target none should work.
 
 First program
 -------------
