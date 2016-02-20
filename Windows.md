@@ -1,7 +1,7 @@
 Binaries
 --------
 
-Create an empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/v2.0.1/jbit.exe/download)** (~167K) into it.
+Create an empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/jbit.exe/download)** (~101K) into it.
 
 From now on, I assume you are using the command prompt and this is your current directory.
 
@@ -47,7 +47,7 @@ Installing cc65
 
 For writing larger programs, or to program in C, you can use [cc65](http://cc65.github.io/cc65/index.html). I assume you have the *standard distribution* of cc65 installed correctly, i.e., you can start ca65, cl65, etc... See [Getting Started](http://cc65.github.io/cc65/getting-started.html) for info on how to do that.
 
-Uncompress **[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.0.0/cc65-jbit.zip/download)** (~500K) in your working directory.
+Uncompress **[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/cc65-jbit.zip/download)** (~479K) in your working directory.
 
 You should see some support files for cc65 that can be used to compile JB files (the binary format of the simulator).
 
