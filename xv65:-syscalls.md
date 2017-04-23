@@ -1,4 +1,4 @@
-In its selection of which syscalls to make available, xv65 follows **[xv6](http://pdos.csail.mit.edu/6.828/2012/xv6.html)** fairly closely. For a description of the xv6 system interfaces, see its textbook / commentary here: [book-rev7.pdf](http://pdos.csail.mit.edu/6.828/2012/xv6/book-rev7.pdf) (~1 MB, Chapter 0 is particularly relevant). There are some (minor) differences, though.
+In its selection of which syscalls to make available, xv65 follows **[xv6](http://pdos.csail.mit.edu/6.828/xv6)** fairly closely. For a description of the xv6 system interfaces, see its textbook / commentary here: [book-rev9.pdf](https://pdos.csail.mit.edu/6.828/2016/xv6/book-rev9.pdf) (~1 MB, Chapter 0 is particularly relevant). There are some (minor) differences, though.
 
 The best starting point to find out how to format the requests is my fork of cc65. You could study the source of xv65.lib [here](https://github.com/efornara/cc65/tree/master/libsrc/xv65), but a better place is probably [sys.c](https://github.com/efornara/cc65/blob/master/samples/xv65/sys.c).
 
