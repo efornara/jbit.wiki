@@ -1,13 +1,11 @@
 Binaries
 --------
 
-Create an empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/jbit.exe/download)** (~101K) into it.
+Create an empty working directory and download **[jbit.exe](http://sourceforge.net/projects/jbit/files/jbit/v2.1.0/jbit.exe/download)** (~102K) into it.
 
 From now on, I assume you are using the command prompt and this is your current directory.
 
 JBit targets Linux and other UNIX-like operating systems, so in Windows you only get a limited version of the simulator (it only supports the stdout device).
-
-I should mention that the executable is cross-compiled using mingw32 on debian and only briefly tested on [wine](http://www.winehq.org/) before release. An old version was tested on a real Windows machine and worked fine, though.
 
 Assembly (jbit)
 ---------------
@@ -42,12 +40,14 @@ jbit supports more than one "device". To see which devices your version of jbit 
 
 In Windows, it is only stdout. You can still write programs for other devices, though. Please, refer to [jbit(1)](http://efornara.github.io/jbit/jbit.1.html), in particular the IO2 section.
 
+UPDATE: An experimental IO2 simulator is in development, but at the moment it can only simulate the MICROIO subset of IO2.
+
 Installing cc65
 ---------------
 
 For writing larger programs, or to program in C, you can use [cc65](http://cc65.github.io/cc65/index.html). I assume you have the *standard distribution* of cc65 installed correctly, i.e., you can start ca65, cl65, etc... See [Getting Started](http://cc65.github.io/cc65/getting-started.html) for info on how to do that.
 
-Uncompress **[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/cc65-jbit.zip/download)** (~479K) in your working directory.
+Uncompress **[cc65-jbit.zip](http://sourceforge.net/projects/jbit/files/jbit/v2.1.0/cc65-jbit.zip/download)** (~479K) in your working directory.
 
 You should see some support files for cc65 that can be used to compile JB files (the binary format of the simulator).
 
