@@ -5,9 +5,9 @@ In this page, I assume that you have installed Jack Palevich's terminal. Other (
 Basic Usage
 -----------
 
-Download **[jbit-android-arm-pie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/jbit-android-arm-pie.bin/download)** (~128K) for Android 4.1+, or **[jbit-android-arm-nopie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2/jbit-android-arm-nopie.bin/download)** (~120K) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
+Download **[jbit-android-arm-pie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.1.0/jbit-android-arm-pie.bin/download)** (~128K) for Android 4.1+, or **[jbit-android-arm-nopie.bin](http://sourceforge.net/projects/jbit/files/jbit/v2.1.0/jbit-android-arm-nopie.bin/download)** (~140K) for Android <4.1 into your phone, noting the location of the file (e.g. /mnt/sdcard/Download).
 
-Binaries for other architectures (X86 and MIPS), together with static versions of the binaries are available [here](http://sourceforge.net/projects/jbit/files/jbit/v2.0.2) (the `jbit-*-android-all.*` archives).
+Binaries for other architectures (X86 and MIPS), together with static versions of the binaries are available [here](http://sourceforge.net/projects/jbit/files/jbit/v2.1.0) (the `jbit-*-android-all.*` archives).
 
 From the terminal, go to a directory where you can make files executable:
 
